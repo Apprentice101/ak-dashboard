@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:19:21.964Z",
-  "exportedAt": "2026-12-03T03:22:31.172Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:31:35.587Z",
+  "exportedAt": "2026-12-09T17:37:44.170Z",
   "districtCode": "AK-AL",
   "data": {
     "DISTRICT": {
@@ -194,7 +194,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "unconfirmed",
         "notes": "Source for 2024 RCV tabulation (Nov. 20) and certification (Nov. 30) timing used as 2026 estimate analogues."
       },
@@ -244,7 +244,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "unconfirmed",
         "notes": "Would have added tribal ID as accepted voter ID, removed hunting/fishing licenses, created a ballot-curing process, and tightened voter-roll inactive-status timeline. Vetoed by Gov. Dunleavy April 30, 2026; override outcome unconfirmed."
       },
@@ -1806,17 +1806,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-ak-auto",
-      "startedAt": "2026-12-03T03:19:12.772Z",
-      "completedAt": "2026-12-03T03:19:21.964Z",
+      "id": "run-2026-12-09-ak-auto",
+      "startedAt": "2026-12-09T17:31:28.983Z",
+      "completedAt": "2026-12-09T17:31:35.587Z",
       "triggerType": "scheduled",
       "sourcesChecked": 9,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for AK. Sources checked: 9. LLM verifications: 9. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-09 for AK. Sources checked: 9. LLM verifications: 9. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:19:21.964Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:31:35.587Z",
     "WEEKLY_REPORT": {
       "id": "wr-ak-2026-w28",
       "periodStart": "2026-07-09",
